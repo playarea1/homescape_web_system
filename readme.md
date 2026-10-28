@@ -64,11 +64,16 @@ demo123*
 
 ## Local development
 
+This repository is a copy of [PaulleDemon/Django-website-template](https://github.com/PaulleDemon/Django-website-template).
+
 follow the below steps :
-1. Star the repo: https://github.com/PaulleDemon/Django-website-template
+1. Star this repository: https://github.com/playarea1/homescape_web_system
    
 2. Clone the repo
-`git clone https://github.com/PaulleDemon/Django-website-template`
+```bash
+git clone https://github.com/playarea1/homescape_web_system.git
+cd homescape_web_system
+```
 
 3. Install python 3.8 or above.
 https://www.python.org/downloads/
@@ -179,7 +184,7 @@ To add scripts at the end of the elements
 
 Deploy to vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FPaulleDemon%2FDjango-website-template&demo-title=Django%20website%20template&demo-description=A%20starters%20template%20for%20django%20developers%2C%20freelancers%20and%20agencies&demo-url=https%3A%2F%2Fdjango-website-template.vercel.app%2F)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fplayarea1%2Fhomescape_web_system&demo-title=Django%20website%20template&demo-description=A%20starter%20template%20for%20Django%20developers%2C%20freelancers%20and%20agencies&demo-url=https%3A%2F%2Fdjango-website-template.vercel.app%2F)
 
 or
 
